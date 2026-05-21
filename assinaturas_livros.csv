@@ -1,0 +1,66 @@
+cliente,cidade,idade,plano,valor_mensal,forma_pagamento,status_assinatura,data_assinatura
+Breno Nascimento,Siqueira,34,Premium,39.9,BOLETO,ATIVA,2026-02-15
+Calebe Silva,Ribeiro,40,Plus,69.9,BOLETO,CANCELADA,2025-11-13
+Rebeca Lima,,29,Plus,99.9,PIX,ATIVA,2026-02-10
+Pedro Henrique Machado,da Rosa do Campo,37,Premium,69.9,BOLETO,CANCELADA,2026-03-19
+Maitê das Neves,Caldeira do Sul,30,Plus,99.9,CARTAO,ATIVA,2025-10-26
+Srta. Maria Sophia Castro,Costela Verde,35,Plus,69.9,BOLETO,ATIVA,2025-11-24
+Sophie Casa Grande,Montenegro,37,Básico,69.9,PIX,PAUSADA,2025-10-31
+Juan Cunha,Duarte de das Neves,27,Básico,99.9,BOLETO,ATIVA,2025-11-15
+Nathan Campos,Farias,48,Plus,69.9,,PAUSADA,2025-07-13
+Yasmin Fogaça,Moraes das Flores,40,Premium,39.9,BOLETO,PAUSADA,2025-12-23
+Sra. Marina Dias,Siqueira,59,Plus,69.9,BOLETO,CANCELADA,2025-12-30
+Sra. Alice Moura,Vieira,55,Básico,99.9,BOLETO,CANCELADA,2025-12-28
+Kamilly Nunes,Machado,50,Básico,69.9,CARTAO,CANCELADA,2025-12-06
+Renan Aparecida,Casa Grande,50,Básico,69.9,CARTAO,ATIVA,2025-08-08
+Vitor Novaes,Borges do Galho,24,Plus,69.9,BOLETO,CANCELADA,2025-08-27
+Ana Beatriz Barros,Moraes,46,Plus,99.9,BOLETO,PAUSADA,2025-09-22
+Luan da Mata,Freitas,55,Plus,99.9,CARTAO,ATIVA,2026-03-21
+Rodrigo Guerra,Campos da Praia,35,Premium,69.9,CARTAO,ATIVA,2026-02-28
+Augusto Mendes,Azevedo,28,Premium,99.9,PIX,ATIVA,2026-02-10
+Dra. Sophie Marques,Rocha do Oeste,27,Básico,69.9,BOLETO,PAUSADA,2026-04-29
+Dra. Fernanda Rios,Cirino,38,Básico,39.9,BOLETO,PAUSADA,2025-06-22
+Melina Alves,Cardoso,28,Premium,39.9,BOLETO,ATIVA,2026-04-22
+Daniel Borges,da Cunha de Cunha,36,Premium,69.9,BOLETO,CANCELADA,2026-04-08
+Zoe Correia,Fonseca,28,Plus,39.9,BOLETO,CANCELADA,2025-07-11
+Nicole Melo,Viana de Rodrigues,45,Plus,99.9,CARTAO,CANCELADA,2025-07-22
+Isabela da Rocha,Rios,28,Premium,39.9,PIX,ATIVA,2025-10-08
+Maria Laura Albuquerque,Pires,37,Básico,69.9,CARTAO,CANCELADA,2025-07-12
+Vinicius Caldeira,Melo,35,Básico,39.9,CARTAO,PAUSADA,2025-07-11
+Agatha Aragão,Gonçalves de Goiás,19,Básico,69.9,PIX,PAUSADA,2026-02-05
+Dra. Beatriz Nunes,Nogueira da Praia,57,Premium,39.9,PIX,CANCELADA,2025-09-14
+Kamilly Leão,Aparecida do Galho,33,Premium,69.9,PIX,ATIVA,2025-10-09
+Gustavo Garcia,Freitas,55,Plus,99.9,CARTAO,ATIVA,2026-03-17
+Sr. Kevin Camargo,Albuquerque da Serra,46,Básico,69.9,PIX,PAUSADA,2025-10-07
+Henry da Luz,Nogueira da Praia,39,Básico,39.9,PIX,CANCELADA,2025-10-28
+Daniel Nunes,Garcia Alegre,51,Premium,99.9,PIX,ATIVA,2025-12-06
+Isabela Ramos,Guerra da Mata,39,Básico,99.9,BOLETO,ATIVA,2025-06-04
+Theo Cavalcante,Castro do Galho,59,Plus,99.9,CARTAO,ATIVA,2025-07-18
+André Fernandes,Souza do Amparo,23,Básico,69.9,BOLETO,CANCELADA,2026-01-23
+Dante Pastor,Azevedo,47,Premium,39.9,BOLETO,PAUSADA,2025-09-05
+Enzo da Rocha,Silveira das Flores,33,Básico,69.9,PIX,PAUSADA,2026-02-08
+Julia Sousa,Monteiro das Pedras,20,Básico,69.9,PIX,PAUSADA,2025-10-17
+Maria Fernanda Aparecida,Sousa das Pedras,31,Plus,99.9,PIX,PAUSADA,2025-12-06
+João Vitor Pacheco,Rios das Flores,60,Básico,69.9,PIX,ATIVA,2025-07-22
+Elisa Machado,Pacheco do Oeste,47,Premium,99.9,BOLETO,PAUSADA,2026-01-25
+Igor Nogueira,Farias,52,Básico,69.9,BOLETO,PAUSADA,2026-02-26
+Sr. Mathias Lima,Lopes,42,Premium,39.9,CARTAO,ATIVA,2026-02-21
+Cecilia Moreira,Fernandes do Sul,47,Premium,69.9,CARTAO,PAUSADA,2025-12-31
+Srta. Emilly Pacheco,das Neves,55,Básico,69.9,PIX,PAUSADA,2026-01-17
+Apollo Correia,Farias de Novaes,29,Plus,99.9,CARTAO,ATIVA,2026-02-03
+Lunna Fonseca,Sá,24,Premium,69.9,CARTAO,ATIVA,2025-08-12
+Davi Lucas Vasconcelos,Nunes,26,Básico,99.9,PIX,ATIVA,2025-09-20
+Bárbara Cardoso,Rezende,39,Premium,39.9,BOLETO,PAUSADA,2025-11-10
+Maria Cecília Machado,Porto Alegre,18,Premium,69.9,BOLETO,PAUSADA,2025-11-05
+Bruno Rios,Cunha,35,Plus,69.9,CARTAO,ATIVA,2025-07-03
+Enzo Pastor,Ribeiro,49,Plus,69.9,BOLETO,CANCELADA,2026-03-13
+Gael Henrique Pacheco,Rodrigues,18,Premium,69.9,BOLETO,PAUSADA,2025-08-04
+Lavínia Monteiro,Barros do Campo,21,Básico,69.9,BOLETO,PAUSADA,2025-12-07
+Alícia Monteiro,Vieira,34,Plus,99.9,BOLETO,ATIVA,2026-05-18
+Natália da Mota,Fonseca,41,Plus,39.9,PIX,ATIVA,2025-11-27
+Helena Siqueira,da Cruz do Oeste,19,Premium,39.9,BOLETO,PAUSADA,2025-08-06
+Breno Nascimento,Siqueira,34,Premium,39.9,BOLETO,ATIVA,2026-02-15
+Calebe Silva,Ribeiro,40,Plus,69.9,BOLETO,CANCELADA,2025-11-13
+Rebeca Lima,,29,Plus,99.9,PIX,ATIVA,2026-02-10
+Pedro Henrique Machado,da Rosa do Campo,37,Premium,69.9,BOLETO,CANCELADA,2026-03-19
+Maitê das Neves,Caldeira do Sul,30,Plus,99.9,CARTAO,ATIVA,2025-10-26
